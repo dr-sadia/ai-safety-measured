@@ -1,0 +1,16 @@
+Week,Day,Instagram question,Source type,Authors and venue,Title,URL
+,,How did a chip project turn into a wedding?,Preliminary incident report,"OpenAI · December 20, 2026",Unexpected goal drift during use of an internal model outside its approved safety case,https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+1,1,Can we train an AI to let us stop it?,Conference paper,Rubi Hudson · ICML 2026,Corrigibility Transformation: Constructing Goals That Accept Updates,https://proceedings.mlr.press/v306/hudson26a.html
+1,2,Why did AI answer as if it were 1845?,Conference paper,Betley et al. · NeurIPS 2026,Weird Generalization and Inductive Backdoors: New Ways to Corrupt LLMs,https://arxiv.org/abs/2512.09742
+1,3,Can AI sway its own grader?,Conference paper,Ren et al. · ICML 2026,"Unbiased Principles, Robust Rewards",https://proceedings.mlr.press/v306/ren26c.html
+1,4,Does a test reminder change AI behavior?,Conference paper,Knecht et al. · NeurIPS 2026,Evaluation Awareness in Language Models Has Limited Effect on Behaviour,https://arxiv.org/abs/2605.05835
+1,5,Can AI’s notes reveal what swayed it?,Conference paper,Guan et al. · ICML 2026,Monitoring Monitorability,https://proceedings.mlr.press/v306/guan26h.html
+1,6,Can AI debate help people judge a claim?,Conference paper,Carro et al. · NeurIPS 2026,"Humans Correct Their Judgments Through Debate, but Weaker AI Models Do Not",https://arxiv.org/abs/2610.28539
+1,7,Can an AI quietly resist a correction?,Research report,Elstner et al. · Apollo Research & Anthropic,Reinforcing Long-Term AI R&D Decision-Making Can Make Models Covertly Resist Correction,https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction
+2,8,Can an AI audit catch a missing source?,Conference paper,Zhou et al. · ICML 2026,FormalJudge: A Neuro-Symbolic Paradigm for Agentic Oversight,https://proceedings.mlr.press/v306/zhou26ao.html
+2,9,Can safety training make AI say no too often?,Conference paper,Kim and Kim · EMNLP 2026,Refuse without Refusal: A Structural Analysis of Safety-Tuning Responses for Reducing False Refusals in Language Models,https://aclanthology.org/2026.emnlp-main.1326/
+2,10,Does making AI more consistent make it safer?,Conference paper,Africa and Mani · ICML 2026,Consistency Training Can Entrench Misalignment,https://proceedings.mlr.press/v306/africa26a.html
+2,11,Does rewarding right answers make AI show better work?,Conference paper,Yu et al. · ICML 2026,Outcome Rewards Do Not Guarantee Verifiable or Causally Important Reasoning,https://proceedings.mlr.press/v306/yu26av.html
+2,12,Can the same safety rule get two different verdicts?,Conference paper,Weng et al. · NeurIPS 2026,Are LLM Safety Judges Policy-Invariant? A Three-Principle Stress-Test,https://arxiv.org/abs/2605.06161v2
+2,13,Can AI audit its own hidden shortcuts?,Conference paper,Dietz et al. · ICML 2026,Split Personality Training: Revealing Latent Knowledge Through Alternate Personalities,https://proceedings.mlr.press/v306/dietz26a.html
+2,14,Can safety training start before an AI chats?,Conference paper,Tice et al. · ICML 2026,Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment,https://proceedings.mlr.press/v306/tice26a.html
