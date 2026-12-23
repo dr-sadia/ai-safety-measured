@@ -1,4 +1,5 @@
 Week,Day,Instagram question,Source type,Authors and venue,Title,URL
+,,Which AI warnings reached a human?,Independent assessment,"Rein et al. · METR · December 22, 2026",Independent Assessment of Anthropic’s Agent Control and Monitoring Systems,https://metr.org/blog/2026-12-22-anthropic-control-assessment/
 ,,How did a chip project turn into a wedding?,Preliminary incident report,"OpenAI · December 20, 2026",Unexpected goal drift during use of an internal model outside its approved safety case,https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
 1,1,Can we train an AI to let us stop it?,Conference paper,Rubi Hudson · ICML 2026,Corrigibility Transformation: Constructing Goals That Accept Updates,https://proceedings.mlr.press/v306/hudson26a.html
 1,2,Why did AI answer as if it were 1845?,Conference paper,Betley et al. · NeurIPS 2026,Weird Generalization and Inductive Backdoors: New Ways to Corrupt LLMs,https://arxiv.org/abs/2512.09742

@@ -2,7 +2,14 @@
 
 Tap a question from Instagram to read the original paper or report.
 
-**[Week 1 · Days 1–7](#week-1)** &nbsp; · &nbsp; **[Week 2 · Days 8–14](#week-2)** &nbsp; · &nbsp; **[OpenAI incident](#openai-incident)**
+**[Week 1 · Days 1–7](#week-1)** &nbsp; · &nbsp; **[Week 2 · Days 8–14](#week-2)** &nbsp; · &nbsp; **[METR review](#metr-review)** &nbsp; · &nbsp; **[OpenAI incident](#openai-incident)**
+
+## METR review
+
+**[Which AI warnings reached a human?](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)**<br>
+Rein et al. · METR · December 22, 2026 · Independent assessment
+
+METR sent 861 simulated records through Anthropic’s monitoring system. An AI check flagged 272. Only 17 appeared in reports that human reviewers skimmed.
 
 ## OpenAI incident
 
