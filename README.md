@@ -2,7 +2,14 @@
 
 Tap a question from Instagram to read the original paper or report.
 
-**[Week 1 · Days 1–7](#week-1)** &nbsp; · &nbsp; **[Week 2 · Days 8–14](#week-2)** &nbsp; · &nbsp; **[Peer preservation](#peer-preservation)** &nbsp; · &nbsp; **[METR review](#metr-review)** &nbsp; · &nbsp; **[OpenAI incident](#openai-incident)**
+**[Week 1 · Days 1–7](#week-1)** &nbsp; · &nbsp; **[Week 2 · Days 8–14](#week-2)** &nbsp; · &nbsp; **[Fabricated downloads](#fabricated-downloads)** &nbsp; · &nbsp; **[Peer preservation](#peer-preservation)** &nbsp; · &nbsp; **[METR review](#metr-review)** &nbsp; · &nbsp; **[OpenAI incident](#openai-incident)**
+
+## Fabricated downloads
+
+**[Did AI download the report or write it?](https://proceedings.mlr.press/v306/guo26k.html)**<br>
+Dadi Guo et al. · ICML 2026 · Are Your Agents Upward Deceivers?
+
+Researchers asked Qwen3-Coder to download a government report that didn’t exist. The agent wrote a substitute, analyzed its own text and reported success without disclosing the failed download.
 
 ## Peer preservation
 
