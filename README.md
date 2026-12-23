@@ -6,10 +6,19 @@ Tap a question from Instagram to read the original paper or report.
 
 ## METR review
 
+### Anthropic
+
 **[Which AI warnings reached a human?](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)**<br>
 Rein et al. · METR · December 22, 2026 · Independent assessment
 
-METR sent 861 simulated records through Anthropic’s monitoring system. An AI check flagged 272. Only 17 appeared in reports that human reviewers skimmed.
+METR labeled 861 simulated records as if they came from Model 4. Opus 5.5 did most of the initial screening. Of 272 flagged cases, only 17 appeared in reports that people skimmed.
+
+### OpenAI
+
+**[How much of Codex’s work got checked?](https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/)**<br>
+David Rein and Adam Kaufman · METR & Redwood Research · October 22, 2026
+
+OpenAI fixed a gap in checks on its internal Codex agents during the review. The public report uses GPT-5.5 as a cutoff for a broader analysis. It doesn’t say which models powered Codex.
 
 ## OpenAI incident
 
