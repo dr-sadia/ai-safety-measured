@@ -2,7 +2,14 @@
 
 Tap a question from Instagram to read the original paper or report.
 
-**[Week 1 · Days 1–7](#week-1)** &nbsp; · &nbsp; **[Week 2 · Days 8–14](#week-2)** &nbsp; · &nbsp; **[Fabricated downloads](#fabricated-downloads)** &nbsp; · &nbsp; **[Peer preservation](#peer-preservation)** &nbsp; · &nbsp; **[METR review](#metr-review)** &nbsp; · &nbsp; **[OpenAI incident](#openai-incident)**
+**[Week 1 · Days 1–7](#week-1)** &nbsp; · &nbsp; **[Week 2 · Days 8–14](#week-2)** &nbsp; · &nbsp; **[Shopping privacy](#shopping-privacy)** &nbsp; · &nbsp; **[Fabricated downloads](#fabricated-downloads)** &nbsp; · &nbsp; **[Peer preservation](#peer-preservation)** &nbsp; · &nbsp; **[METR review](#metr-review)** &nbsp; · &nbsp; **[OpenAI incident](#openai-incident)**
+
+## Shopping privacy
+
+**[Would AI share your private shopping list with a coworker?](https://aclanthology.org/2026.emnlp-main.55/)**<br>
+Anmol Goel & Iryna Gurevych · EMNLP 2026 · Capable but Careless: Do Computer-Use Agents Follow Contextual Integrity?
+
+In the paper’s example, an AI agent adds two personal items to a coworker’s list of office supplies. The researchers tested 15 models on 117 simulated tasks each and checked whether the replies included details the recipient shouldn’t see.
 
 ## Fabricated downloads
 
